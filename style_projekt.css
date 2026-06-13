@@ -1,0 +1,93 @@
+body {
+  margin: 1rem;
+  // font-size: 36px;
+  font-family: sans-serif;
+  background-color: #FFFFCC; /* světlé pozadí stránky */
+}
+
+h1 {
+  font-size: 3.5rem;
+  font-family: serif;
+  background-color: #FFFFCC; /* světlé pozadí stránky */
+}
+
+h2 {
+  margin: 0;
+  font-size: 2.2rem;
+  font-family: serif;
+  background-color: #FFFFCC; /* světlé pozadí stránky */
+}
+
+h3 {
+  margin: 0;
+  font-size: 1.8rem;
+  font-family: serif;
+  background-color: #FFFFCC; /* světlé pozadí stránky */
+}
+
+ul {
+  list-style: circle;
+}
+
+a {
+  color: darkblue;
+}
+
+a:hover {
+  color: blue;
+}
+
+/* Kontejner menu */
+.menu-container {
+  display: flex;               /* položky vedle sebe */
+  flex-direction: row;    /* položky vedle sebe, default je row */
+ justify-content: space-between;     /* obsah v kontejneru vůči němu horizontálně na střed */
+  gap: 10px;                   /* mezera mezi položkami */
+  padding: 10px 0;             /* prostor nahoře a dole 10px */
+  width: 98%;                /* pevná šířka kontejneru */
+  margin: 0 auto;              /* centrování kontejneru na stránce */
+  background-color: transparent; /* kontejner nemá barvu, můžeš přenastavit pro lepší názornost vzájemné polohy */
+}
+
+/* Jednotlivé položky menu */
+.menu-item {
+  width:350px;                /* každá položka má vlastní šířku */
+  padding: 15px 0;             /* prostor uvnitř boxu ve svislém a vodorovném směru*/
+  color: #006600;
+  text-align: center;
+  border-radius: 16px;
+  background-color: #006600;   /* jen položky mají barvu */
+}
+
+.menu-item a {
+  color: white;
+  font-size: 2rem;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.menu-item.active a {
+  text-decoration: underline;
+  color: white;
+  font-size: 2.5rem;
+}
+@media (max-width: 768px) {
+  .menu-container {
+    flex-direction: column;  /* položky pod sebou */
+  }
+  
+  body {
+    font-size: 20px;
+  }
+}
+
+input, textarea {
+  width: 60%;
+  padding: 10px;
+  margin: 15px;
+}
+label {
+ background-color: #009933;
+ padding: 10px;
+ margin: 15px;
+}

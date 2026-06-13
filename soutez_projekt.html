@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <title>Kontakt</title>
+    <meta charset='utf-8'>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style_projekt.css">
+  </head>
+  <body>
+  
+  <div class="menu-container">
+    <div class="menu-item"><a href="domu_projekt.html">Domů</a></div>
+    <div class="menu-item"><a href="postavy_projekt.html">Postavy</a></div>
+    <div class="menu-item"><a href="kapitoly_projekt.html">Kapitoly</a></div>    
+    <div class="menu-item"><a href="autor_projekt.html">Autor</a></div>
+    <div class="menu-item active"><a href="soutez_projekt.html">Soutěž</a></div>
+    <div class="menu-item"><a href="kontakty_projekt.html">Kontakt</a></div>
+  </div>
+      <h1>Soutěž</h1>
+<form action="odeslani.php" method="post">
+
+  <!-- Textové pole -->
+  <label for="jmeno">Jméno:</label><br>
+  <input type="text" id="jmeno" name="jmeno" required><br><br>
+
+  <!-- Email -->
+  <label for="email">Email:</label><br>
+  <input type="email" id="email" name="email" required><br><br>
+
+  <!-- Textarea -->
+  <label for="zprava">Má oblíbená hláška:</label><br>
+  <textarea id="zprava" name="zprava" rows="4" required></textarea><br><br>
+
+  <!-- Checkboxy -->
+  <p>Důvod:</p>
+  <input type="checkbox" id="je to velká pravda" name="důvod[]" value="je to velká pravda">
+  <label for="je to velká pravda">Je to velká pravda</label><br>
+  
+  <input type="checkbox" id="je to vtipné" name="důvod[]" value="je to vtipné">
+  <label for="je to vtipné">Je to vtipné</label><br>
+  
+  <input type="checkbox" id="do toho mi nic není" name="důvod[]" value="do toho mi nic není">
+  <label for="do toho mi nic není">Do toho mi nic není</label><br><br>
+
+  <!-- Radio buttony -->
+  <p>Pohlaví:</p>
+  <input type="radio" id="muz" name="pohlavi" value="Muž" required>
+  <label for="muz">Muž</label><br>
+
+  <input type="radio" id="zena" name="pohlavi" value="Žena" required>
+  <label for="zena">Žena</label><br><br>
+
+  <!-- Select -->
+  <label for="švejka jsem">Švejka jsem:</label><br>
+  <select id="švejka jsem" name="švejka jsem" required>
+    <option value="">-- Vyber --</option>
+    <option value="četl">četl</option>
+    <option value="slyšel jako audioknihu">slyšel jako audioknihu</option>
+    <option value="viděl ve filmu">viděl ve filmu</option>
+  </select><br><br>
+
+  <!-- Odeslání a reset -->
+  <input type="submit" value="Odeslat">
+  <input type="reset" value="Vymazat">
+
+</form>
+  </body>
+</html>
+
+  </body>
+</html>
